@@ -13,9 +13,7 @@ dist/
 build/
 .turbo/
 
-# Media inputs & rendered outputs (keep folders via .gitkeep)
-video-samples/*
-!video-samples/.gitkeep
+# Media outputs (keep folders via .gitkeep)
 rendered-videos/*
 !rendered-videos/.gitkeep
 out/
